@@ -1,0 +1,16 @@
+# Ignore the output_pdfs directory and all its contents
+output_pdfs/
+
+# Ignore the temp_images directory and all its contents
+temp_images/
+
+# Ignore the .venv directory (Python virtual environment)
+.venv/
+
+
+# Ignore the compiled Python files
+__pycache__/
+*.pyc
+
+# Ignore the urls.txt file
+urls.txt
